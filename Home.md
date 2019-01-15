@@ -66,6 +66,7 @@ solament pot pertànyer a una carrera.
 
 **4.** Documenteu i expliqueu de forma adient els processos que heu seguit.
 
+---
 
 **1.** Instal·lació paradigm (Descarrega pàgina oficial)
 - Comandes 
@@ -95,3 +96,5 @@ _Generació de codi java_
 **3.** Proveu de generar un codi Java per les relacions que heu dissenyat.
 
 **4.** Documenteu i expliqueu de forma adient els processos que heu seguit.
+
+---
