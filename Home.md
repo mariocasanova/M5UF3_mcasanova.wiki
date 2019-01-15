@@ -64,15 +64,16 @@ solament pot pertànyer a una carrera.
 
 **1.** Instal·lació paradigm (Descarrega pàgina oficial)
 - Comandes 
-     > chmod 777 arxiu (_Per a donar permisos_)
-     > bash arxiu (_Per obrir el instalador_)
+     - chmod 777 arxiu (_Per a donar permisos_)
+     - bash arxiu (_Per obrir el instalador_)
 
 _Exercici_
+
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_079.png)
 
 _Model en Paradigm_
-![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_065.png)
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_067.png)
 
 _Generació de codi java_
-![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_067.png)
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_065.png)
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_068.png)
