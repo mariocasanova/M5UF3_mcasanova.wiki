@@ -2,18 +2,18 @@ Welcome to the M5UF3_mcasanova wiki!
 
 Feu les suposicions addicionals que considereu raonables dins el context.
 
-## 1. En una acadèmia els professors fan classe als alumnes matriculats de manera que tot
-professor fa classe almenys a un alumne i tot alumne rep classe d'un únic professor.
+#### 1. En una acadèmia els professors fan classe als alumnes matriculats de manera que tot
+#### professor fa classe almenys a un alumne i tot alumne rep classe d'un únic professor.
 
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_069.png)
 
-## 2. Els professors d'un centre poden ser o no tutors d'un alumne, en qualsevol cas els
-alumnes solament podran tenir un únic tutor.
+#### 2. Els professors d'un centre poden ser o no tutors d'un alumne, en qualsevol cas els
+#### alumnes solament podran tenir un únic tutor.
 
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_070.png)
 
-3. En un comerç, un client compra diversos productes, i un producte pot ser comprat per
-diversos clients.
+#### 3. En un comerç, un client compra diversos productes, i un producte pot ser comprat per
+#### diversos clients.
 
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_071.png)
 
