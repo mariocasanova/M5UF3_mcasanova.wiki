@@ -48,6 +48,6 @@ solament pot pertànyer a una carrera.
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_077.png)
 
 **10.** Exercici: calcula la cardinalitat de la següent relació ternària
-
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_079.png)
 
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_078.png)
