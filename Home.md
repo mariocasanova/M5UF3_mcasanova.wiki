@@ -51,3 +51,28 @@ solament pot pertànyer a una carrera.
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_079.png)
 
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_078.png)
+
+---
+
+**Utilitzeu el popular software CASE Visual Paradigm CE per representar les relacions vistes**
+**en l’exercici anterior. Heu de modelar correctament les funcions, accions i els atributs de cada entitat**
+**( classe).**
+**1.** Descarregueu i instal.leu Visual Paradigm CE.
+**2.** Representar les relacions de l’exercici anterior.
+**3.** Proveu de generar un codi Java per les relacions que heu dissenyat.
+**4.** Documenteu i expliqueu de forma adient els processos que heu seguit.
+
+**1.** Instal·lació paradigm (Descarrega pàgina oficial)
+- Comandes 
+     > chmod 777 arxiu (_Per a donar permisos_)
+     > bash arxiu (_Per obrir el instalador_)
+
+_Exercici_
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_079.png)
+
+_Model en Paradigm_
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_065.png)
+
+_Generació de codi java_
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_067.png)
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_068.png)
