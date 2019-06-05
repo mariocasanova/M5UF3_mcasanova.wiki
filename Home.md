@@ -73,15 +73,12 @@ solament pot pertànyer a una carrera.
      - chmod 777 arxiu (_Per a donar permisos_)
      - bash arxiu (_Per obrir el instalador_)
 
-_Exercici_
-
-![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_079.png)
-
 _Model en Paradigm_
-![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_067.png)
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Sin%20título1.png)
 
 _Generació de codi java_
-![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_065.png)
-![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_068.png)
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Sin%20título.png)
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Sin%20título2.png)
+![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Sin%20título4.png)
 
 ---
