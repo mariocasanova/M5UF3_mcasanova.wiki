@@ -85,16 +85,3 @@ _Generació de codi java_
 ![](https://github.com/mariocasanova/M5UF3_mcasanova/blob/master/Selecci%C3%B3_068.png)
 
 ---
-
-**Utilitzeu el popular software IDE Eclipse, proporciona un plugin anomenat Papyrus per fer**
-**diagrama de classes.**
-
-**1.** Descarregueu i instal.leu Eclipse per desenvolupadors JAVA.
-
-**2.** Instal.leu el plugin Papyrus.
-
-**3.** Proveu de generar un codi Java per les relacions que heu dissenyat.
-
-**4.** Documenteu i expliqueu de forma adient els processos que heu seguit.
-
----
